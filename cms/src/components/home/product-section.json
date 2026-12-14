@@ -1,0 +1,58 @@
+{
+  "collectionName": "components_home_product_section",
+  "info": {
+    "displayName": "Product section",
+    "icon": "grid"
+  },
+  "options": {},
+  "attributes": {
+    "eyebrow": {
+      "type": "string"
+    },
+    "heading": {
+      "type": "string"
+    },
+    "source": {
+      "type": "enumeration",
+      "enum": [
+        "new_arrivals",
+        "best_sellers",
+        "on_sale",
+        "collection",
+        "category"
+      ],
+      "default": "new_arrivals"
+    },
+    "collection": {
+      "type": "relation",
+      "relation": "oneToOne",
+      "target": "api::collection.collection"
+    },
+    "category": {
+      "type": "relation",
+      "relation": "oneToOne",
+      "target": "api::category.category"
+    },
+    "limit": {
+      "type": "integer",
+      "default": 8,
+      "min": 1,
+      "max": 24
+    },
+    "layout": {
+      "type": "enumeration",
+      "enum": [
+        "grid",
+        "carousel"
+      ],
+      "default": "grid"
+    },
+    "ctaLabel": {
+      "type": "string",
+      "default": "View all"
+    },
+    "ctaUrl": {
+      "type": "string"
+    }
+  }
+}

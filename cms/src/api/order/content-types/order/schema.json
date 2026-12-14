@@ -1,0 +1,129 @@
+{
+  "kind": "collectionType",
+  "collectionName": "orders",
+  "info": {
+    "singularName": "order",
+    "pluralName": "orders",
+    "displayName": "Order",
+    "description": "Created by the storefront checkout. Update status, courier and tracking here."
+  },
+  "options": {
+    "draftAndPublish": false
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "orderNumber": {
+      "type": "string",
+      "required": true,
+      "unique": true
+    },
+    "orderStatus": {
+      "type": "enumeration",
+      "enum": [
+        "pending",
+        "confirmed",
+        "processing",
+        "shipped",
+        "delivered",
+        "cancelled",
+        "refunded"
+      ],
+      "default": "pending"
+    },
+    "paymentStatus": {
+      "type": "enumeration",
+      "enum": [
+        "unpaid",
+        "pending",
+        "paid",
+        "failed",
+        "refunded"
+      ],
+      "default": "unpaid"
+    },
+    "paymentMethod": {
+      "type": "enumeration",
+      "enum": [
+        "cod",
+        "bank_transfer",
+        "payhere",
+        "mintpay",
+        "koko"
+      ],
+      "default": "cod"
+    },
+    "firstName": {
+      "type": "string",
+      "required": true
+    },
+    "lastName": {
+      "type": "string"
+    },
+    "email": {
+      "type": "email",
+      "required": true
+    },
+    "phone": {
+      "type": "string",
+      "required": true
+    },
+    "shippingAddress": {
+      "type": "component",
+      "component": "shop.address",
+      "repeatable": false
+    },
+    "items": {
+      "type": "component",
+      "component": "shop.order-item",
+      "repeatable": true
+    },
+    "subtotal": {
+      "type": "decimal"
+    },
+    "discount": {
+      "type": "decimal",
+      "default": 0
+    },
+    "shippingFee": {
+      "type": "decimal",
+      "default": 0
+    },
+    "total": {
+      "type": "decimal"
+    },
+    "currency": {
+      "type": "string",
+      "default": "LKR"
+    },
+    "couponCode": {
+      "type": "string"
+    },
+    "customerNote": {
+      "type": "text"
+    },
+    "internalNote": {
+      "type": "text"
+    },
+    "courier": {
+      "type": "string"
+    },
+    "trackingNumber": {
+      "type": "string"
+    },
+    "paymentReference": {
+      "type": "string"
+    },
+    "paymentPayload": {
+      "type": "json"
+    },
+    "stockRestored": {
+      "type": "boolean",
+      "default": false
+    },
+    "user": {
+      "type": "relation",
+      "relation": "manyToOne",
+      "target": "plugin::users-permissions.user"
+    }
+  }
+}

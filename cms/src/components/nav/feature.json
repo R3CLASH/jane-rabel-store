@@ -1,0 +1,25 @@
+{
+  "collectionName": "components_nav_feature",
+  "info": {
+    "displayName": "Menu feature tile",
+    "icon": "picture"
+  },
+  "options": {},
+  "attributes": {
+    "label": {
+      "type": "string",
+      "required": true
+    },
+    "url": {
+      "type": "string",
+      "required": true
+    },
+    "image": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images"
+      ]
+    }
+  }
+}

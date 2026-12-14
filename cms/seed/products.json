@@ -1,0 +1,1332 @@
+[
+ {
+  "name": "Halter Tie-Back Midi Dress",
+  "slug": "halter-tie-back-midi-dress",
+  "tone": "black",
+  "shape": "dress",
+  "price": 6090,
+  "compareAtPrice": null,
+  "categories": [
+   "dresses"
+  ],
+  "collections": [
+   "noir-edit"
+  ],
+  "isNewArrival": true,
+  "isBestSeller": false,
+  "color": "Black",
+  "fabric": "Cotton blend",
+  "variants": [
+   {
+    "size": "UK 6 - XS",
+    "color": "Black",
+    "sku": "JR1000-XS",
+    "stock": 3
+   },
+   {
+    "size": "UK 8 - S",
+    "color": "Black",
+    "sku": "JR1000-S",
+    "stock": 2
+   },
+   {
+    "size": "UK 10 - M",
+    "color": "Black",
+    "sku": "JR1000-M",
+    "stock": 4
+   },
+   {
+    "size": "UK 12 - L",
+    "color": "Black",
+    "sku": "JR1000-L",
+    "stock": 6
+   },
+   {
+    "size": "UK 14 - XL",
+    "color": "Black",
+    "sku": "JR1000-XL",
+    "stock": 0
+   },
+   {
+    "size": "UK 16 - XXL",
+    "color": "Black",
+    "sku": "JR1000-XXL",
+    "stock": 0
+   }
+  ],
+  "sortRank": 22,
+  "sku": "JR1000"
+ },
+ {
+  "name": "Off-Shoulder Ruffle Maxi Dress",
+  "slug": "off-shoulder-ruffle-maxi-dress",
+  "tone": "wine",
+  "shape": "maxi",
+  "price": 6490,
+  "compareAtPrice": 6990,
+  "categories": [
+   "dresses",
+   "maxi-dresses",
+   "party-dresses"
+  ],
+  "collections": [
+   "party-wear",
+   "golden-hour"
+  ],
+  "isNewArrival": true,
+  "isBestSeller": true,
+  "color": "Wine",
+  "fabric": "Textured crepe",
+  "variants": [
+   {
+    "size": "UK 6 - XS",
+    "color": "Wine",
+    "sku": "JR1001-XS",
+    "stock": 8
+   },
+   {
+    "size": "UK 8 - S",
+    "color": "Wine",
+    "sku": "JR1001-S",
+    "stock": 5
+   },
+   {
+    "size": "UK 10 - M",
+    "color": "Wine",
+    "sku": "JR1001-M",
+    "stock": 0
+   },
+   {
+    "size": "UK 12 - L",
+    "color": "Wine",
+    "sku": "JR1001-L",
+    "stock": 3
+   },
+   {
+    "size": "UK 14 - XL",
+    "color": "Wine",
+    "sku": "JR1001-XL",
+    "stock": 5
+   },
+   {
+    "size": "UK 16 - XXL",
+    "color": "Wine",
+    "sku": "JR1001-XXL",
+    "stock": 0
+   }
+  ],
+  "sortRank": 21,
+  "sku": "JR1001"
+ },
+ {
+  "name": "Satin Slip Midi Dress",
+  "slug": "satin-slip-midi-dress",
+  "tone": "champagne",
+  "shape": "dress",
+  "price": 7290,
+  "compareAtPrice": null,
+  "categories": [
+   "dresses",
+   "party-dresses"
+  ],
+  "collections": [
+   "party-wear",
+   "golden-hour"
+  ],
+  "isNewArrival": true,
+  "isBestSeller": false,
+  "color": "Champagne",
+  "fabric": "Satin",
+  "variants": [
+   {
+    "size": "UK 6 - XS",
+    "color": "Champagne",
+    "sku": "JR1002-XS",
+    "stock": 5
+   },
+   {
+    "size": "UK 8 - S",
+    "color": "Champagne",
+    "sku": "JR1002-S",
+    "stock": 2
+   },
+   {
+    "size": "UK 10 - M",
+    "color": "Champagne",
+    "sku": "JR1002-M",
+    "stock": 0
+   },
+   {
+    "size": "UK 12 - L",
+    "color": "Champagne",
+    "sku": "JR1002-L",
+    "stock": 0
+   },
+   {
+    "size": "UK 14 - XL",
+    "color": "Champagne",
+    "sku": "JR1002-XL",
+    "stock": 4
+   },
+   {
+    "size": "UK 16 - XXL",
+    "color": "Champagne",
+    "sku": "JR1002-XXL",
+    "stock": 4
+   }
+  ],
+  "sortRank": 20,
+  "sku": "JR1002"
+ },
+ {
+  "name": "Wrap Front Bodycon Maxi Dress",
+  "slug": "wrap-front-bodycon-maxi-dress",
+  "tone": "emerald",
+  "shape": "maxi",
+  "price": 5690,
+  "compareAtPrice": null,
+  "categories": [
+   "dresses",
+   "maxi-dresses"
+  ],
+  "collections": [
+   "golden-hour"
+  ],
+  "isNewArrival": true,
+  "isBestSeller": false,
+  "color": "Emerald",
+  "fabric": "Stretch jersey",
+  "variants": [
+   {
+    "size": "UK 6 - XS",
+    "color": "Emerald",
+    "sku": "JR1003-XS",
+    "stock": 0
+   },
+   {
+    "size": "UK 8 - S",
+    "color": "Emerald",
+    "sku": "JR1003-S",
+    "stock": 2
+   },
+   {
+    "size": "UK 10 - M",
+    "color": "Emerald",
+    "sku": "JR1003-M",
+    "stock": 0
+   },
+   {
+    "size": "UK 12 - L",
+    "color": "Emerald",
+    "sku": "JR1003-L",
+    "stock": 5
+   },
+   {
+    "size": "UK 14 - XL",
+    "color": "Emerald",
+    "sku": "JR1003-XL",
+    "stock": 4
+   },
+   {
+    "size": "UK 16 - XXL",
+    "color": "Emerald",
+    "sku": "JR1003-XXL",
+    "stock": 0
+   }
+  ],
+  "sortRank": 19,
+  "sku": "JR1003"
+ },
+ {
+  "name": "Long-Sleeve Lace Dress",
+  "slug": "long-sleeve-lace-dress",
+  "tone": "ivory",
+  "shape": "dress",
+  "price": 7490,
+  "compareAtPrice": null,
+  "categories": [
+   "dresses",
+   "party-dresses"
+  ],
+  "collections": [
+   "party-wear",
+   "golden-hour"
+  ],
+  "isNewArrival": true,
+  "isBestSeller": false,
+  "color": "Ivory",
+  "fabric": "Lace with lining",
+  "variants": [
+   {
+    "size": "UK 6 - XS",
+    "color": "Ivory",
+    "sku": "JR1004-XS",
+    "stock": 8
+   },
+   {
+    "size": "UK 8 - S",
+    "color": "Ivory",
+    "sku": "JR1004-S",
+    "stock": 5
+   },
+   {
+    "size": "UK 10 - M",
+    "color": "Ivory",
+    "sku": "JR1004-M",
+    "stock": 0
+   },
+   {
+    "size": "UK 12 - L",
+    "color": "Ivory",
+    "sku": "JR1004-L",
+    "stock": 2
+   },
+   {
+    "size": "UK 14 - XL",
+    "color": "Ivory",
+    "sku": "JR1004-XL",
+    "stock": 6
+   },
+   {
+    "size": "UK 16 - XXL",
+    "color": "Ivory",
+    "sku": "JR1004-XXL",
+    "stock": 6
+   }
+  ],
+  "sortRank": 18,
+  "sku": "JR1004"
+ },
+ {
+  "name": "Pleated Square-Neck Dress",
+  "slug": "pleated-square-neck-dress",
+  "tone": "dusty rose",
+  "shape": "dress",
+  "price": 5990,
+  "compareAtPrice": null,
+  "categories": [
+   "dresses"
+  ],
+  "collections": [
+   "office-wear"
+  ],
+  "isNewArrival": false,
+  "isBestSeller": true,
+  "color": "Dusty Rose",
+  "fabric": "Crepe",
+  "variants": [
+   {
+    "size": "UK 6 - XS",
+    "color": "Dusty Rose",
+    "sku": "JR1005-XS",
+    "stock": 5
+   },
+   {
+    "size": "UK 8 - S",
+    "color": "Dusty Rose",
+    "sku": "JR1005-S",
+    "stock": 0
+   },
+   {
+    "size": "UK 10 - M",
+    "color": "Dusty Rose",
+    "sku": "JR1005-M",
+    "stock": 5
+   },
+   {
+    "size": "UK 12 - L",
+    "color": "Dusty Rose",
+    "sku": "JR1005-L",
+    "stock": 5
+   },
+   {
+    "size": "UK 14 - XL",
+    "color": "Dusty Rose",
+    "sku": "JR1005-XL",
+    "stock": 4
+   },
+   {
+    "size": "UK 16 - XXL",
+    "color": "Dusty Rose",
+    "sku": "JR1005-XXL",
+    "stock": 0
+   }
+  ],
+  "sortRank": 17,
+  "sku": "JR1005"
+ },
+ {
+  "name": "Gold Mesh Party Dress",
+  "slug": "gold-mesh-party-dress",
+  "tone": "gold",
+  "shape": "dress",
+  "price": 7990,
+  "compareAtPrice": 8490,
+  "categories": [
+   "dresses",
+   "party-dresses"
+  ],
+  "collections": [
+   "party-wear",
+   "golden-hour"
+  ],
+  "isNewArrival": true,
+  "isBestSeller": true,
+  "color": "Gold",
+  "fabric": "Mesh over lining",
+  "variants": [
+   {
+    "size": "UK 6 - XS",
+    "color": "Gold",
+    "sku": "JR1006-XS",
+    "stock": 2
+   },
+   {
+    "size": "UK 8 - S",
+    "color": "Gold",
+    "sku": "JR1006-S",
+    "stock": 0
+   },
+   {
+    "size": "UK 10 - M",
+    "color": "Gold",
+    "sku": "JR1006-M",
+    "stock": 5
+   },
+   {
+    "size": "UK 12 - L",
+    "color": "Gold",
+    "sku": "JR1006-L",
+    "stock": 8
+   },
+   {
+    "size": "UK 14 - XL",
+    "color": "Gold",
+    "sku": "JR1006-XL",
+    "stock": 2
+   },
+   {
+    "size": "UK 16 - XXL",
+    "color": "Gold",
+    "sku": "JR1006-XXL",
+    "stock": 3
+   }
+  ],
+  "sortRank": 16,
+  "sku": "JR1006"
+ },
+ {
+  "name": "Belted Shirt Dress",
+  "slug": "belted-shirt-dress",
+  "tone": "sand",
+  "shape": "dress",
+  "price": 5490,
+  "compareAtPrice": null,
+  "categories": [
+   "dresses"
+  ],
+  "collections": [
+   "office-wear"
+  ],
+  "isNewArrival": false,
+  "isBestSeller": true,
+  "color": "Sand",
+  "fabric": "Linen blend",
+  "variants": [
+   {
+    "size": "UK 6 - XS",
+    "color": "Sand",
+    "sku": "JR1007-XS",
+    "stock": 4
+   },
+   {
+    "size": "UK 8 - S",
+    "color": "Sand",
+    "sku": "JR1007-S",
+    "stock": 2
+   },
+   {
+    "size": "UK 10 - M",
+    "color": "Sand",
+    "sku": "JR1007-M",
+    "stock": 5
+   },
+   {
+    "size": "UK 12 - L",
+    "color": "Sand",
+    "sku": "JR1007-L",
+    "stock": 0
+   },
+   {
+    "size": "UK 14 - XL",
+    "color": "Sand",
+    "sku": "JR1007-XL",
+    "stock": 5
+   },
+   {
+    "size": "UK 16 - XXL",
+    "color": "Sand",
+    "sku": "JR1007-XXL",
+    "stock": 3
+   }
+  ],
+  "sortRank": 15,
+  "sku": "JR1007"
+ },
+ {
+  "name": "One-Shoulder Draped Maxi Dress",
+  "slug": "one-shoulder-draped-maxi-dress",
+  "tone": "navy",
+  "shape": "maxi",
+  "price": 6890,
+  "compareAtPrice": null,
+  "categories": [
+   "dresses",
+   "maxi-dresses",
+   "party-dresses"
+  ],
+  "collections": [
+   "party-wear",
+   "noir-edit"
+  ],
+  "isNewArrival": true,
+  "isBestSeller": false,
+  "color": "Midnight Navy",
+  "fabric": "Satin crepe",
+  "variants": [
+   {
+    "size": "UK 6 - XS",
+    "color": "Midnight Navy",
+    "sku": "JR1008-XS",
+    "stock": 5
+   },
+   {
+    "size": "UK 8 - S",
+    "color": "Midnight Navy",
+    "sku": "JR1008-S",
+    "stock": 8
+   },
+   {
+    "size": "UK 10 - M",
+    "color": "Midnight Navy",
+    "sku": "JR1008-M",
+    "stock": 6
+   },
+   {
+    "size": "UK 12 - L",
+    "color": "Midnight Navy",
+    "sku": "JR1008-L",
+    "stock": 2
+   },
+   {
+    "size": "UK 14 - XL",
+    "color": "Midnight Navy",
+    "sku": "JR1008-XL",
+    "stock": 0
+   },
+   {
+    "size": "UK 16 - XXL",
+    "color": "Midnight Navy",
+    "sku": "JR1008-XXL",
+    "stock": 5
+   }
+  ],
+  "sortRank": 14,
+  "sku": "JR1008"
+ },
+ {
+  "name": "Floral Mesh V-Neck Dress",
+  "slug": "floral-mesh-v-neck-dress",
+  "tone": "blush",
+  "shape": "dress",
+  "price": 7090,
+  "compareAtPrice": null,
+  "categories": [
+   "dresses"
+  ],
+  "collections": [
+   "golden-hour"
+  ],
+  "isNewArrival": true,
+  "isBestSeller": false,
+  "color": "Blush",
+  "fabric": "Printed mesh",
+  "variants": [
+   {
+    "size": "UK 6 - XS",
+    "color": "Blush",
+    "sku": "JR1009-XS",
+    "stock": 5
+   },
+   {
+    "size": "UK 8 - S",
+    "color": "Blush",
+    "sku": "JR1009-S",
+    "stock": 6
+   },
+   {
+    "size": "UK 10 - M",
+    "color": "Blush",
+    "sku": "JR1009-M",
+    "stock": 2
+   },
+   {
+    "size": "UK 12 - L",
+    "color": "Blush",
+    "sku": "JR1009-L",
+    "stock": 3
+   },
+   {
+    "size": "UK 14 - XL",
+    "color": "Blush",
+    "sku": "JR1009-XL",
+    "stock": 0
+   },
+   {
+    "size": "UK 16 - XXL",
+    "color": "Blush",
+    "sku": "JR1009-XXL",
+    "stock": 5
+   }
+  ],
+  "sortRank": 13,
+  "sku": "JR1009"
+ },
+ {
+  "name": "Ruffle Corset Top",
+  "slug": "ruffle-corset-top",
+  "tone": "black",
+  "shape": "top",
+  "price": 3890,
+  "compareAtPrice": null,
+  "categories": [
+   "tops"
+  ],
+  "collections": [
+   "noir-edit",
+   "party-wear"
+  ],
+  "isNewArrival": true,
+  "isBestSeller": true,
+  "color": "Black",
+  "fabric": "Cotton poplin",
+  "variants": [
+   {
+    "size": "UK 6 - XS",
+    "color": "Black",
+    "sku": "JR1010-XS",
+    "stock": 6
+   },
+   {
+    "size": "UK 8 - S",
+    "color": "Black",
+    "sku": "JR1010-S",
+    "stock": 0
+   },
+   {
+    "size": "UK 10 - M",
+    "color": "Black",
+    "sku": "JR1010-M",
+    "stock": 5
+   },
+   {
+    "size": "UK 12 - L",
+    "color": "Black",
+    "sku": "JR1010-L",
+    "stock": 0
+   },
+   {
+    "size": "UK 14 - XL",
+    "color": "Black",
+    "sku": "JR1010-XL",
+    "stock": 5
+   },
+   {
+    "size": "UK 16 - XXL",
+    "color": "Black",
+    "sku": "JR1010-XXL",
+    "stock": 2
+   }
+  ],
+  "sortRank": 12,
+  "sku": "JR1010"
+ },
+ {
+  "name": "Lace-Up Back Blouse",
+  "slug": "lace-up-back-blouse",
+  "tone": "white",
+  "shape": "top",
+  "price": 3990,
+  "compareAtPrice": null,
+  "categories": [
+   "tops"
+  ],
+  "collections": [
+   "office-wear"
+  ],
+  "isNewArrival": true,
+  "isBestSeller": false,
+  "color": "White",
+  "fabric": "Cotton",
+  "variants": [
+   {
+    "size": "UK 6 - XS",
+    "color": "White",
+    "sku": "JR1011-XS",
+    "stock": 4
+   },
+   {
+    "size": "UK 8 - S",
+    "color": "White",
+    "sku": "JR1011-S",
+    "stock": 6
+   },
+   {
+    "size": "UK 10 - M",
+    "color": "White",
+    "sku": "JR1011-M",
+    "stock": 5
+   },
+   {
+    "size": "UK 12 - L",
+    "color": "White",
+    "sku": "JR1011-L",
+    "stock": 4
+   },
+   {
+    "size": "UK 14 - XL",
+    "color": "White",
+    "sku": "JR1011-XL",
+    "stock": 8
+   },
+   {
+    "size": "UK 16 - XXL",
+    "color": "White",
+    "sku": "JR1011-XXL",
+    "stock": 3
+   }
+  ],
+  "sortRank": 11,
+  "sku": "JR1011"
+ },
+ {
+  "name": "Satin Cowl-Neck Cami",
+  "slug": "satin-cowl-neck-cami",
+  "tone": "champagne",
+  "shape": "top",
+  "price": 3490,
+  "compareAtPrice": null,
+  "categories": [
+   "tops"
+  ],
+  "collections": [
+   "golden-hour"
+  ],
+  "isNewArrival": false,
+  "isBestSeller": false,
+  "color": "Champagne",
+  "fabric": "Satin",
+  "variants": [
+   {
+    "size": "UK 6 - XS",
+    "color": "Champagne",
+    "sku": "JR1012-XS",
+    "stock": 0
+   },
+   {
+    "size": "UK 8 - S",
+    "color": "Champagne",
+    "sku": "JR1012-S",
+    "stock": 0
+   },
+   {
+    "size": "UK 10 - M",
+    "color": "Champagne",
+    "sku": "JR1012-M",
+    "stock": 0
+   },
+   {
+    "size": "UK 12 - L",
+    "color": "Champagne",
+    "sku": "JR1012-L",
+    "stock": 0
+   },
+   {
+    "size": "UK 14 - XL",
+    "color": "Champagne",
+    "sku": "JR1012-XL",
+    "stock": 0
+   },
+   {
+    "size": "UK 16 - XXL",
+    "color": "Champagne",
+    "sku": "JR1012-XXL",
+    "stock": 0
+   }
+  ],
+  "sortRank": 10,
+  "sku": "JR1012"
+ },
+ {
+  "name": "Classic Oversized Tee - Black",
+  "slug": "classic-oversized-tee-black",
+  "tone": "black",
+  "shape": "tee",
+  "price": 2490,
+  "compareAtPrice": null,
+  "categories": [
+   "tops",
+   "oversized-tees"
+  ],
+  "collections": [
+   "noir-edit"
+  ],
+  "isNewArrival": false,
+  "isBestSeller": true,
+  "color": "Black",
+  "fabric": "Heavyweight cotton",
+  "variants": [
+   {
+    "size": "UK 6 - XS",
+    "color": "Black",
+    "sku": "JR1013-XS",
+    "stock": 4
+   },
+   {
+    "size": "UK 8 - S",
+    "color": "Black",
+    "sku": "JR1013-S",
+    "stock": 5
+   },
+   {
+    "size": "UK 10 - M",
+    "color": "Black",
+    "sku": "JR1013-M",
+    "stock": 4
+   },
+   {
+    "size": "UK 12 - L",
+    "color": "Black",
+    "sku": "JR1013-L",
+    "stock": 3
+   },
+   {
+    "size": "UK 14 - XL",
+    "color": "Black",
+    "sku": "JR1013-XL",
+    "stock": 3
+   },
+   {
+    "size": "UK 16 - XXL",
+    "color": "Black",
+    "sku": "JR1013-XXL",
+    "stock": 2
+   }
+  ],
+  "sortRank": 9,
+  "sku": "JR1013"
+ },
+ {
+  "name": "Classic Oversized Tee - Ivory",
+  "slug": "classic-oversized-tee-ivory",
+  "tone": "ivory2",
+  "shape": "tee",
+  "price": 2490,
+  "compareAtPrice": null,
+  "categories": [
+   "tops",
+   "oversized-tees"
+  ],
+  "collections": [],
+  "isNewArrival": false,
+  "isBestSeller": false,
+  "color": "Ivory",
+  "fabric": "Heavyweight cotton",
+  "variants": [
+   {
+    "size": "UK 6 - XS",
+    "color": "Ivory",
+    "sku": "JR1014-XS",
+    "stock": 8
+   },
+   {
+    "size": "UK 8 - S",
+    "color": "Ivory",
+    "sku": "JR1014-S",
+    "stock": 2
+   },
+   {
+    "size": "UK 10 - M",
+    "color": "Ivory",
+    "sku": "JR1014-M",
+    "stock": 6
+   },
+   {
+    "size": "UK 12 - L",
+    "color": "Ivory",
+    "sku": "JR1014-L",
+    "stock": 8
+   },
+   {
+    "size": "UK 14 - XL",
+    "color": "Ivory",
+    "sku": "JR1014-XL",
+    "stock": 2
+   },
+   {
+    "size": "UK 16 - XXL",
+    "color": "Ivory",
+    "sku": "JR1014-XXL",
+    "stock": 0
+   }
+  ],
+  "sortRank": 8,
+  "sku": "JR1014"
+ },
+ {
+  "name": "Puff-Sleeve Crop Top",
+  "slug": "puff-sleeve-crop-top",
+  "tone": "sage",
+  "shape": "top",
+  "price": 3290,
+  "compareAtPrice": 3790,
+  "categories": [
+   "tops"
+  ],
+  "collections": [],
+  "isNewArrival": true,
+  "isBestSeller": false,
+  "color": "Sage",
+  "fabric": "Cotton blend",
+  "variants": [
+   {
+    "size": "UK 6 - XS",
+    "color": "Sage",
+    "sku": "JR1015-XS",
+    "stock": 5
+   },
+   {
+    "size": "UK 8 - S",
+    "color": "Sage",
+    "sku": "JR1015-S",
+    "stock": 3
+   },
+   {
+    "size": "UK 10 - M",
+    "color": "Sage",
+    "sku": "JR1015-M",
+    "stock": 5
+   },
+   {
+    "size": "UK 12 - L",
+    "color": "Sage",
+    "sku": "JR1015-L",
+    "stock": 4
+   },
+   {
+    "size": "UK 14 - XL",
+    "color": "Sage",
+    "sku": "JR1015-XL",
+    "stock": 3
+   },
+   {
+    "size": "UK 16 - XXL",
+    "color": "Sage",
+    "sku": "JR1015-XXL",
+    "stock": 6
+   }
+  ],
+  "sortRank": 7,
+  "sku": "JR1015"
+ },
+ {
+  "name": "Satin Bias-Cut Midi Skirt",
+  "slug": "satin-bias-cut-midi-skirt",
+  "tone": "champagne",
+  "shape": "skirt",
+  "price": 4490,
+  "compareAtPrice": null,
+  "categories": [
+   "skirts"
+  ],
+  "collections": [
+   "golden-hour"
+  ],
+  "isNewArrival": true,
+  "isBestSeller": false,
+  "color": "Champagne",
+  "fabric": "Satin",
+  "variants": [
+   {
+    "size": "UK 6 - XS",
+    "color": "Champagne",
+    "sku": "JR1016-XS",
+    "stock": 4
+   },
+   {
+    "size": "UK 8 - S",
+    "color": "Champagne",
+    "sku": "JR1016-S",
+    "stock": 3
+   },
+   {
+    "size": "UK 10 - M",
+    "color": "Champagne",
+    "sku": "JR1016-M",
+    "stock": 5
+   },
+   {
+    "size": "UK 12 - L",
+    "color": "Champagne",
+    "sku": "JR1016-L",
+    "stock": 0
+   },
+   {
+    "size": "UK 14 - XL",
+    "color": "Champagne",
+    "sku": "JR1016-XL",
+    "stock": 0
+   },
+   {
+    "size": "UK 16 - XXL",
+    "color": "Champagne",
+    "sku": "JR1016-XXL",
+    "stock": 5
+   }
+  ],
+  "sortRank": 6,
+  "sku": "JR1016"
+ },
+ {
+  "name": "Pleated Maxi Skirt",
+  "slug": "pleated-maxi-skirt",
+  "tone": "black",
+  "shape": "skirt",
+  "price": 4890,
+  "compareAtPrice": null,
+  "categories": [
+   "skirts"
+  ],
+  "collections": [
+   "noir-edit",
+   "office-wear"
+  ],
+  "isNewArrival": false,
+  "isBestSeller": true,
+  "color": "Black",
+  "fabric": "Pleated chiffon",
+  "variants": [
+   {
+    "size": "UK 6 - XS",
+    "color": "Black",
+    "sku": "JR1017-XS",
+    "stock": 4
+   },
+   {
+    "size": "UK 8 - S",
+    "color": "Black",
+    "sku": "JR1017-S",
+    "stock": 2
+   },
+   {
+    "size": "UK 10 - M",
+    "color": "Black",
+    "sku": "JR1017-M",
+    "stock": 8
+   },
+   {
+    "size": "UK 12 - L",
+    "color": "Black",
+    "sku": "JR1017-L",
+    "stock": 3
+   },
+   {
+    "size": "UK 14 - XL",
+    "color": "Black",
+    "sku": "JR1017-XL",
+    "stock": 2
+   },
+   {
+    "size": "UK 16 - XXL",
+    "color": "Black",
+    "sku": "JR1017-XXL",
+    "stock": 4
+   }
+  ],
+  "sortRank": 5,
+  "sku": "JR1017"
+ },
+ {
+  "name": "Tailored Pencil Skirt",
+  "slug": "tailored-pencil-skirt",
+  "tone": "taupe",
+  "shape": "skirt",
+  "price": 3990,
+  "compareAtPrice": 4590,
+  "categories": [
+   "skirts"
+  ],
+  "collections": [
+   "office-wear"
+  ],
+  "isNewArrival": false,
+  "isBestSeller": false,
+  "color": "Taupe",
+  "fabric": "Suiting",
+  "variants": [
+   {
+    "size": "UK 6 - XS",
+    "color": "Taupe",
+    "sku": "JR1018-XS",
+    "stock": 4
+   },
+   {
+    "size": "UK 8 - S",
+    "color": "Taupe",
+    "sku": "JR1018-S",
+    "stock": 0
+   },
+   {
+    "size": "UK 10 - M",
+    "color": "Taupe",
+    "sku": "JR1018-M",
+    "stock": 6
+   },
+   {
+    "size": "UK 12 - L",
+    "color": "Taupe",
+    "sku": "JR1018-L",
+    "stock": 0
+   },
+   {
+    "size": "UK 14 - XL",
+    "color": "Taupe",
+    "sku": "JR1018-XL",
+    "stock": 8
+   },
+   {
+    "size": "UK 16 - XXL",
+    "color": "Taupe",
+    "sku": "JR1018-XXL",
+    "stock": 5
+   }
+  ],
+  "sortRank": 4,
+  "sku": "JR1018"
+ },
+ {
+  "name": "Linen Shirt & Trouser Set",
+  "slug": "linen-shirt-trouser-set",
+  "tone": "sand",
+  "shape": "set",
+  "price": 7990,
+  "compareAtPrice": null,
+  "categories": [
+   "sets"
+  ],
+  "collections": [
+   "office-wear"
+  ],
+  "isNewArrival": true,
+  "isBestSeller": false,
+  "color": "Sand",
+  "fabric": "Linen blend",
+  "variants": [
+   {
+    "size": "UK 6 - XS",
+    "color": "Sand",
+    "sku": "JR1019-XS",
+    "stock": 5
+   },
+   {
+    "size": "UK 8 - S",
+    "color": "Sand",
+    "sku": "JR1019-S",
+    "stock": 8
+   },
+   {
+    "size": "UK 10 - M",
+    "color": "Sand",
+    "sku": "JR1019-M",
+    "stock": 8
+   },
+   {
+    "size": "UK 12 - L",
+    "color": "Sand",
+    "sku": "JR1019-L",
+    "stock": 3
+   },
+   {
+    "size": "UK 14 - XL",
+    "color": "Sand",
+    "sku": "JR1019-XL",
+    "stock": 3
+   },
+   {
+    "size": "UK 16 - XXL",
+    "color": "Sand",
+    "sku": "JR1019-XXL",
+    "stock": 6
+   }
+  ],
+  "sortRank": 3,
+  "sku": "JR1019"
+ },
+ {
+  "name": "Knit Crop & Skirt Set",
+  "slug": "knit-crop-skirt-set",
+  "tone": "mocha",
+  "shape": "set",
+  "price": 6990,
+  "compareAtPrice": null,
+  "categories": [
+   "sets"
+  ],
+  "collections": [],
+  "isNewArrival": true,
+  "isBestSeller": true,
+  "color": "Mocha",
+  "fabric": "Rib knit",
+  "variants": [
+   {
+    "size": "UK 6 - XS",
+    "color": "Mocha",
+    "sku": "JR1020-XS",
+    "stock": 3
+   },
+   {
+    "size": "UK 8 - S",
+    "color": "Mocha",
+    "sku": "JR1020-S",
+    "stock": 5
+   },
+   {
+    "size": "UK 10 - M",
+    "color": "Mocha",
+    "sku": "JR1020-M",
+    "stock": 4
+   },
+   {
+    "size": "UK 12 - L",
+    "color": "Mocha",
+    "sku": "JR1020-L",
+    "stock": 5
+   },
+   {
+    "size": "UK 14 - XL",
+    "color": "Mocha",
+    "sku": "JR1020-XL",
+    "stock": 8
+   },
+   {
+    "size": "UK 16 - XXL",
+    "color": "Mocha",
+    "sku": "JR1020-XXL",
+    "stock": 4
+   }
+  ],
+  "sortRank": 2,
+  "sku": "JR1020"
+ },
+ {
+  "name": "Blazer & Wide-Leg Set",
+  "slug": "blazer-wide-leg-set",
+  "tone": "black",
+  "shape": "set",
+  "price": 9990,
+  "compareAtPrice": null,
+  "categories": [
+   "sets"
+  ],
+  "collections": [
+   "office-wear",
+   "noir-edit"
+  ],
+  "isNewArrival": false,
+  "isBestSeller": false,
+  "color": "Black",
+  "fabric": "Suiting",
+  "variants": [
+   {
+    "size": "UK 6 - XS",
+    "color": "Black",
+    "sku": "JR1021-XS",
+    "stock": 0
+   },
+   {
+    "size": "UK 8 - S",
+    "color": "Black",
+    "sku": "JR1021-S",
+    "stock": 8
+   },
+   {
+    "size": "UK 10 - M",
+    "color": "Black",
+    "sku": "JR1021-M",
+    "stock": 0
+   },
+   {
+    "size": "UK 12 - L",
+    "color": "Black",
+    "sku": "JR1021-L",
+    "stock": 3
+   },
+   {
+    "size": "UK 14 - XL",
+    "color": "Black",
+    "sku": "JR1021-XL",
+    "stock": 4
+   },
+   {
+    "size": "UK 16 - XXL",
+    "color": "Black",
+    "sku": "JR1021-XXL",
+    "stock": 6
+   }
+  ],
+  "sortRank": 1,
+  "sku": "JR1021"
+ },
+ {
+  "name": "Gift Voucher - Rs 5,000",
+  "slug": "gift-voucher-rs-5-000",
+  "shape": "voucher",
+  "amount": "5,000",
+  "price": 5000,
+  "compareAtPrice": null,
+  "categories": [
+   "gift-vouchers"
+  ],
+  "collections": [],
+  "isNewArrival": false,
+  "isBestSeller": false,
+  "color": null,
+  "fabric": null,
+  "variants": [],
+  "productType": "gift_voucher",
+  "trackInventory": false,
+  "sortRank": 0,
+  "sku": "JRGV5000"
+ },
+ {
+  "name": "Gift Voucher - Rs 10,000",
+  "slug": "gift-voucher-rs-10-000",
+  "shape": "voucher",
+  "amount": "10,000",
+  "price": 10000,
+  "compareAtPrice": null,
+  "categories": [
+   "gift-vouchers"
+  ],
+  "collections": [],
+  "isNewArrival": false,
+  "isBestSeller": false,
+  "color": null,
+  "fabric": null,
+  "variants": [],
+  "productType": "gift_voucher",
+  "trackInventory": false,
+  "sortRank": 0,
+  "sku": "JRGV10000"
+ }
+]

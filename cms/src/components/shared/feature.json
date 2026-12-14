@@ -1,0 +1,31 @@
+{
+  "collectionName": "components_shared_feature",
+  "info": {
+    "displayName": "Feature",
+    "icon": "star"
+  },
+  "options": {},
+  "attributes": {
+    "icon": {
+      "type": "enumeration",
+      "enum": [
+        "truck",
+        "sparkle",
+        "chat",
+        "lock",
+        "heart",
+        "star",
+        "gift",
+        "return"
+      ],
+      "default": "sparkle"
+    },
+    "title": {
+      "type": "string",
+      "required": true
+    },
+    "text": {
+      "type": "text"
+    }
+  }
+}

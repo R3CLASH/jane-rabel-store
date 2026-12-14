@@ -1,0 +1,17 @@
+{
+  "collectionName": "components_shared_announcement",
+  "info": {
+    "displayName": "Announcement",
+    "icon": "bullhorn"
+  },
+  "options": {},
+  "attributes": {
+    "text": {
+      "type": "string",
+      "required": true
+    },
+    "url": {
+      "type": "string"
+    }
+  }
+}

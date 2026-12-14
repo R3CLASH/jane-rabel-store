@@ -1,0 +1,45 @@
+{
+  "collectionName": "components_shop_order_item",
+  "info": {
+    "displayName": "Order item",
+    "icon": "shopping-cart"
+  },
+  "options": {},
+  "attributes": {
+    "productDocumentId": {
+      "type": "string"
+    },
+    "name": {
+      "type": "string",
+      "required": true
+    },
+    "slug": {
+      "type": "string"
+    },
+    "size": {
+      "type": "string"
+    },
+    "color": {
+      "type": "string"
+    },
+    "sku": {
+      "type": "string"
+    },
+    "image": {
+      "type": "string"
+    },
+    "unitPrice": {
+      "type": "decimal",
+      "required": true
+    },
+    "quantity": {
+      "type": "integer",
+      "required": true,
+      "min": 1
+    },
+    "lineTotal": {
+      "type": "decimal",
+      "required": true
+    }
+  }
+}

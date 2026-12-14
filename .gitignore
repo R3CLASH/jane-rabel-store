@@ -1,0 +1,15 @@
+node_modules
+.next
+dist
+build
+.tmp
+.env
+.env.local
+cms/public/uploads/*
+!cms/public/uploads/.gitkeep
+.DS_Store
+
+.strapi
+cms/.strapi
+*.tsbuildinfo
+next-env.d.ts

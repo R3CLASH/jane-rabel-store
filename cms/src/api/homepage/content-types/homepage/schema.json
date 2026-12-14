@@ -1,0 +1,95 @@
+{
+  "kind": "singleType",
+  "collectionName": "homepages",
+  "info": {
+    "singularName": "homepage",
+    "pluralName": "homepages",
+    "displayName": "Homepage",
+    "description": ""
+  },
+  "options": {
+    "draftAndPublish": false
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "heroSlides": {
+      "type": "component",
+      "component": "home.hero-slide",
+      "repeatable": true
+    },
+    "tilesEyebrow": {
+      "type": "string"
+    },
+    "tilesHeading": {
+      "type": "string"
+    },
+    "collectionTiles": {
+      "type": "component",
+      "component": "home.tile",
+      "repeatable": true
+    },
+    "newArrivals": {
+      "type": "component",
+      "component": "home.product-section",
+      "repeatable": false
+    },
+    "bestSellers": {
+      "type": "component",
+      "component": "home.product-section",
+      "repeatable": false
+    },
+    "promoBanner": {
+      "type": "component",
+      "component": "home.banner",
+      "repeatable": false
+    },
+    "featuredEdit": {
+      "type": "component",
+      "component": "home.product-section",
+      "repeatable": false
+    },
+    "videoBlock": {
+      "type": "component",
+      "component": "home.video-block",
+      "repeatable": false
+    },
+    "ugcHeading": {
+      "type": "string"
+    },
+    "ugcText": {
+      "type": "string"
+    },
+    "ugcImages": {
+      "type": "media",
+      "multiple": true,
+      "allowedTypes": [
+        "images"
+      ]
+    },
+    "instagramHandle": {
+      "type": "string"
+    },
+    "instagramUrl": {
+      "type": "string"
+    },
+    "aboutHeading": {
+      "type": "string"
+    },
+    "aboutPillars": {
+      "type": "component",
+      "component": "shared.feature",
+      "repeatable": true
+    },
+    "testimonialsEyebrow": {
+      "type": "string"
+    },
+    "testimonialsHeading": {
+      "type": "string"
+    },
+    "seo": {
+      "type": "component",
+      "component": "shared.seo",
+      "repeatable": false
+    }
+  }
+}

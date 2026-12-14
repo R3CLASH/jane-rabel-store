@@ -1,0 +1,143 @@
+{
+  "kind": "singleType",
+  "collectionName": "globals",
+  "info": {
+    "singularName": "global",
+    "pluralName": "globals",
+    "displayName": "Global settings",
+    "description": ""
+  },
+  "options": {
+    "draftAndPublish": false
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "siteName": {
+      "type": "string",
+      "default": "Jane Rabel"
+    },
+    "tagline": {
+      "type": "string"
+    },
+    "logo": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images"
+      ]
+    },
+    "favicon": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images"
+      ]
+    },
+    "announcements": {
+      "type": "component",
+      "component": "shared.announcement",
+      "repeatable": true
+    },
+    "currencyCode": {
+      "type": "string",
+      "default": "LKR"
+    },
+    "currencyLabel": {
+      "type": "string",
+      "default": "Rs"
+    },
+    "shippingFee": {
+      "type": "decimal",
+      "default": 450
+    },
+    "freeShippingThreshold": {
+      "type": "decimal",
+      "default": 12000
+    },
+    "installmentsCount": {
+      "type": "integer",
+      "default": 3
+    },
+    "enableCod": {
+      "type": "boolean",
+      "default": true
+    },
+    "enableBankTransfer": {
+      "type": "boolean",
+      "default": true
+    },
+    "enablePayhere": {
+      "type": "boolean",
+      "default": true
+    },
+    "enableMintpay": {
+      "type": "boolean",
+      "default": false
+    },
+    "enableKoko": {
+      "type": "boolean",
+      "default": false
+    },
+    "bankTransferDetails": {
+      "type": "text"
+    },
+    "email": {
+      "type": "string"
+    },
+    "phone": {
+      "type": "string"
+    },
+    "whatsappNumber": {
+      "type": "string"
+    },
+    "storeAddress": {
+      "type": "text"
+    },
+    "storeHours": {
+      "type": "string"
+    },
+    "storeDirectionUrl": {
+      "type": "string"
+    },
+    "storeVisitTitle": {
+      "type": "string"
+    },
+    "storeVisitText": {
+      "type": "text"
+    },
+    "storeVisitImage": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images"
+      ]
+    },
+    "socialLinks": {
+      "type": "component",
+      "component": "shared.social-link",
+      "repeatable": true
+    },
+    "serviceFeatures": {
+      "type": "component",
+      "component": "shared.feature",
+      "repeatable": true
+    },
+    "footerAbout": {
+      "type": "text"
+    },
+    "newsletterTitle": {
+      "type": "string"
+    },
+    "newsletterText": {
+      "type": "string"
+    },
+    "sizeGuide": {
+      "type": "blocks"
+    },
+    "defaultSeo": {
+      "type": "component",
+      "component": "shared.seo",
+      "repeatable": false
+    }
+  }
+}

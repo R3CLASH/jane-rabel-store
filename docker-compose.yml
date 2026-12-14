@@ -1,0 +1,36 @@
+# Local full stack: Postgres + Strapi + Next.js
+#   docker compose up -d db cms     (wait for "Strapi started", then)
+#   docker compose up -d --build web
+services:
+  db:
+    image: postgres:16-alpine
+    environment: { POSTGRES_USER: janerabel, POSTGRES_PASSWORD: janerabel, POSTGRES_DB: janerabel }
+    volumes: [pgdata:/var/lib/postgresql/data]
+    ports: ["5432:5432"]
+  cms:
+    build: ./cms
+    env_file: ./cms/.env
+    environment:
+      DATABASE_HOST: db
+      PUBLIC_URL: http://localhost:1337
+      FRONTEND_URL: http://localhost:3000
+    volumes: [uploads:/app/public/uploads]
+    ports: ["1337:1337"]
+    depends_on: [db]
+  web:
+    build:
+      context: ./web
+      network: host
+      args:
+        STRAPI_URL: http://localhost:1337
+        NEXT_PUBLIC_STRAPI_URL: http://localhost:1337
+        NEXT_PUBLIC_SITE_URL: http://localhost:3000
+    environment:
+      STRAPI_URL: http://cms:1337
+      NEXT_PUBLIC_STRAPI_URL: http://localhost:1337
+      NEXT_PUBLIC_SITE_URL: http://localhost:3000
+      STOREFRONT_SECRET: dev-storefront-secret-change-me
+      REVALIDATE_SECRET: dev-revalidate-secret-change-me
+    ports: ["3000:3000"]
+    depends_on: [cms]
+volumes: { pgdata: {}, uploads: {} }

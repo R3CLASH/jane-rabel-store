@@ -1,0 +1,64 @@
+@import "tailwindcss";
+
+/* Jane Rabel brand tokens – gold on black, Poppins */
+@theme {
+  --color-ink: #070707;
+  --color-coal: #0e0e0e;
+  --color-panel: #151515;
+  --color-panel-2: #1c1c1c;
+  --color-gold: #cca435;
+  --color-gold-soft: #e2c46b;
+  --color-gold-deep: #a8862a;
+  --color-ivory: #f4efe6;
+  --color-mute: #a39e93;
+  --color-line: rgb(204 164 53 / 0.18);
+  --color-danger: #e2735f;
+  --color-success: #8fbf8a;
+  --font-sans: var(--font-poppins), ui-sans-serif, system-ui, sans-serif;
+  --tracking-brand: 0.18em;
+  --tracking-wide2: 0.12em;
+  --animate-fade-in: fade-in 0.5s ease both;
+  @keyframes fade-in { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
+}
+
+html { scroll-behavior: smooth; }
+body {
+  background: var(--color-ink);
+  color: var(--color-ivory);
+  font-family: var(--font-sans);
+  font-weight: 300;
+  -webkit-font-smoothing: antialiased;
+}
+::selection { background: var(--color-gold); color: var(--color-ink); }
+
+@layer components {
+  .container-x { @apply mx-auto w-full max-w-[1480px] px-5 md:px-10; }
+  .eyebrow { @apply text-[11px] font-medium uppercase tracking-[var(--tracking-brand)] text-gold; }
+  .h-display { @apply font-medium uppercase tracking-[var(--tracking-brand)] text-ivory; }
+  .btn, .btn-gold, .btn-outline, .btn-ghost {
+    @apply inline-flex items-center justify-center gap-2 px-7 py-3.5 text-[12px] font-medium uppercase tracking-[var(--tracking-brand)]
+      transition-colors duration-300 disabled:cursor-not-allowed disabled:opacity-50;
+  }
+  .btn-gold { @apply bg-gold text-ink hover:bg-gold-soft; }
+  .btn-outline { @apply border border-gold text-gold hover:bg-gold hover:text-ink; }
+  .btn-ghost { @apply border border-ivory/30 text-ivory hover:border-gold hover:text-gold; }
+  .link-u { @apply relative after:absolute after:-bottom-0.5 after:left-0 after:h-px after:w-0 after:bg-gold after:transition-all hover:after:w-full; }
+  .field {
+    @apply w-full border border-ivory/15 bg-panel px-4 py-3 text-sm text-ivory placeholder:text-mute/70 outline-none transition-colors focus:border-gold;
+  }
+  .label { @apply mb-1.5 block text-[11px] font-medium uppercase tracking-[var(--tracking-wide2)] text-mute; }
+  .no-scrollbar { scrollbar-width: none; }
+  .no-scrollbar::-webkit-scrollbar { display: none; }
+  .prose-jr { @apply text-[15px] leading-7 text-ivory/85; }
+  .prose-jr h2 { @apply mt-10 mb-3 text-lg font-medium uppercase tracking-[var(--tracking-wide2)] text-gold; }
+  .prose-jr h3 { @apply mt-8 mb-2 text-base font-medium text-ivory; }
+  .prose-jr p { @apply mb-4; }
+  .prose-jr ul { @apply mb-5 list-disc space-y-1.5 pl-5 marker:text-gold; }
+  .prose-jr ol { @apply mb-5 list-decimal space-y-1.5 pl-5 marker:text-gold; }
+  .prose-jr a { @apply text-gold underline underline-offset-4; }
+  .prose-jr strong { @apply font-medium text-ivory; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; scroll-behavior: auto !important; }
+}

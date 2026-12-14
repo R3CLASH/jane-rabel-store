@@ -1,0 +1,29 @@
+{
+  "collectionName": "components_shop_variant",
+  "info": {
+    "displayName": "Variant",
+    "icon": "layer"
+  },
+  "options": {},
+  "attributes": {
+    "size": {
+      "type": "string",
+      "required": true
+    },
+    "color": {
+      "type": "string"
+    },
+    "sku": {
+      "type": "string"
+    },
+    "stock": {
+      "type": "integer",
+      "default": 0,
+      "min": 0
+    },
+    "priceOverride": {
+      "type": "decimal",
+      "min": 0
+    }
+  }
+}

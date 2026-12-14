@@ -1,0 +1,18 @@
+{
+  "collectionName": "components_nav_link",
+  "info": {
+    "displayName": "Menu link",
+    "icon": "link"
+  },
+  "options": {},
+  "attributes": {
+    "label": {
+      "type": "string",
+      "required": true
+    },
+    "url": {
+      "type": "string",
+      "required": true
+    }
+  }
+}

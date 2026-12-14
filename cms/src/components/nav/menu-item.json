@@ -1,0 +1,32 @@
+{
+  "collectionName": "components_nav_menu_item",
+  "info": {
+    "displayName": "Menu item",
+    "icon": "bulletList"
+  },
+  "options": {},
+  "attributes": {
+    "label": {
+      "type": "string",
+      "required": true
+    },
+    "url": {
+      "type": "string",
+      "required": true
+    },
+    "highlight": {
+      "type": "boolean",
+      "default": false
+    },
+    "links": {
+      "type": "component",
+      "component": "nav.link",
+      "repeatable": true
+    },
+    "features": {
+      "type": "component",
+      "component": "nav.feature",
+      "repeatable": true
+    }
+  }
+}

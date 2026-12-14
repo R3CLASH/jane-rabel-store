@@ -1,0 +1,56 @@
+{
+  "collectionName": "components_home_hero_slide",
+  "info": {
+    "displayName": "Hero slide",
+    "icon": "picture"
+  },
+  "options": {},
+  "attributes": {
+    "eyebrow": {
+      "type": "string"
+    },
+    "title": {
+      "type": "string"
+    },
+    "subtitle": {
+      "type": "text"
+    },
+    "image": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images"
+      ]
+    },
+    "mobileImage": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images"
+      ]
+    },
+    "video": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "videos"
+      ]
+    },
+    "ctaLabel": {
+      "type": "string",
+      "default": "Shop now"
+    },
+    "ctaUrl": {
+      "type": "string",
+      "default": "/collections/new-arrivals"
+    },
+    "theme": {
+      "type": "enumeration",
+      "enum": [
+        "light-text",
+        "dark-text"
+      ],
+      "default": "light-text"
+    }
+  }
+}
