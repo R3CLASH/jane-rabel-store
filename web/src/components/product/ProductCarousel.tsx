@@ -11,10 +11,10 @@ export default function ProductCarousel({ children }: { children: ReactNode }) {
       <div ref={ref} className="no-scrollbar -mx-5 flex snap-x snap-mandatory gap-4 overflow-x-auto scroll-px-5 px-5 md:mx-0 md:gap-6 md:px-0">
         {children}
       </div>
-      <button aria-label="Previous" onClick={() => scroll(-1)} className="absolute -left-4 top-[38%] hidden h-11 w-11 place-items-center border border-line bg-ink/90 text-ivory hover:text-gold lg:grid">
+      <button aria-label="Previous" onClick={() => scroll(-1)} className="absolute -left-4 top-[38%] hidden h-11 w-11 place-items-center border border-line bg-surface/90 text-ivory hover:text-gold lg:grid">
         <IconChevron className="h-5 w-5 rotate-180" />
       </button>
-      <button aria-label="Next" onClick={() => scroll(1)} className="absolute -right-4 top-[38%] hidden h-11 w-11 place-items-center border border-line bg-ink/90 text-ivory hover:text-gold lg:grid">
+      <button aria-label="Next" onClick={() => scroll(1)} className="absolute -right-4 top-[38%] hidden h-11 w-11 place-items-center border border-line bg-surface/90 text-ivory hover:text-gold lg:grid">
         <IconChevron className="h-5 w-5" />
       </button>
     </div>

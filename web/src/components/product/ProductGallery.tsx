@@ -26,7 +26,7 @@ export default function ProductGallery({ images, name }: { images: Img[]; name: 
         </div>
         {images.length > 1 && (
           <div className="absolute bottom-4 left-1/2 flex -translate-x-1/2 gap-2">
-            {images.map((_, i) => <span key={i} className={`h-[2px] ${i === active ? 'w-8 bg-gold' : 'w-4 bg-ivory/40'}`} />)}
+            {images.map((_, i) => <span key={i} className={`h-[2px] ${i === active ? 'w-8 bg-brand' : 'w-4 bg-ivory/40'}`} />)}
           </div>
         )}
       </div>

@@ -14,7 +14,7 @@ export default function AnnouncementBar({ items }: { items: { text: string; url?
   const go = (d: number) => setI((n) => (n + d + items.length) % items.length);
   const item = items[i];
   return (
-    <div className="bg-gold text-ink">
+    <div className="bg-brand text-ink">
       <div className="container-x flex h-9 items-center justify-between gap-4">
         <button aria-label="Previous announcement" onClick={() => go(-1)} className="opacity-70 hover:opacity-100">
           <IconChevron className="h-4 w-4 rotate-180" />

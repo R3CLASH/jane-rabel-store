@@ -162,7 +162,7 @@ export default function CheckoutForm() {
                 <li key={i.key} className="flex items-center gap-4">
                   <div className="relative aspect-[3/4] w-14 shrink-0 bg-panel">
                     {i.image && <Image src={i.image} alt={i.name} fill sizes="56px" className="object-cover" />}
-                    <span className="absolute -right-2 -top-2 grid h-5 w-5 place-items-center rounded-full bg-gold text-[10px] font-semibold text-ink">{i.quantity}</span>
+                    <span className="absolute -right-2 -top-2 grid h-5 w-5 place-items-center rounded-full bg-brand text-[10px] font-semibold text-ink">{i.quantity}</span>
                   </div>
                   <div className="flex-1 text-sm"><p>{i.name}</p>{i.size && <p className="text-xs text-mute">{i.size}</p>}</div>
                   <p className="text-sm">{formatPrice(i.price * i.quantity)}</p>

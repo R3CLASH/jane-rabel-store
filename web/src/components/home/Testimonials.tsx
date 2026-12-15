@@ -12,7 +12,7 @@ export default function Testimonials({ eyebrow, heading, items }: { eyebrow?: st
   if (!items.length) return null;
   const t = items[i];
   return (
-    <section className="border-t border-line py-16 md:py-24">
+    <section className="theme-dark border-t border-line py-16 md:py-24">
       <div className="container-x flex flex-col items-center text-center">
         {eyebrow && <p className="mb-3 max-w-xl text-[11px] uppercase tracking-[var(--tracking-brand)] text-mute">{eyebrow}</p>}
         {heading && <h2 className="h-display mb-10 text-xl md:text-[28px]">{heading}</h2>}
@@ -26,7 +26,7 @@ export default function Testimonials({ eyebrow, heading, items }: { eyebrow?: st
         {items.length > 1 && (
           <div className="mt-8 flex gap-2.5">
             {items.map((_, k) => (
-              <button key={k} aria-label={`Go to review ${k + 1}`} onClick={() => setI(k)} className={`h-[2px] transition-all ${k === i ? 'w-10 bg-gold' : 'w-5 bg-ivory/30'}`} />
+              <button key={k} aria-label={`Go to review ${k + 1}`} onClick={() => setI(k)} className={`h-[2px] transition-all ${k === i ? 'w-10 bg-brand' : 'w-5 bg-ivory/30'}`} />
             ))}
           </div>
         )}

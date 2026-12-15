@@ -5,7 +5,7 @@ import { IconPin } from '../ui/Icons';
 export default function StoreVisit({ g }: { g?: Global | null }) {
   if (!g?.storeVisitTitle) return null;
   return (
-    <section className="grid border-t border-line md:grid-cols-2">
+    <section className="theme-dark grid border-t border-line md:grid-cols-2">
       <div className="relative min-h-[340px] bg-panel md:min-h-[520px]">
         <StrapiImage media={g.storeVisitImage} alt={g.storeVisitTitle} fill sizes="(min-width: 768px) 50vw, 100vw" className="object-cover" />
       </div>

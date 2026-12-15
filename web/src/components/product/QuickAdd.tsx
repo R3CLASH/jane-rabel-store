@@ -22,7 +22,7 @@ export default function QuickAdd({ product, label }: { product: QP; label: strin
     <div className="pointer-events-none absolute inset-x-0 top-0 hidden aspect-[3/4] md:block">
       <div className="pointer-events-none absolute inset-x-3 bottom-3 translate-y-2 opacity-0 group-hover:pointer-events-auto focus-within:pointer-events-auto transition-all duration-300 group-hover:translate-y-0 group-hover:opacity-100 focus-within:translate-y-0 focus-within:opacity-100">
         {open && !single ? (
-          <div className="bg-ink/95 p-3 backdrop-blur">
+          <div className="on-media bg-ink/95 p-3 backdrop-blur">
             <p className="mb-2 text-center text-[10px] uppercase tracking-[var(--tracking-brand)] text-mute">Select size</p>
             <div className="flex flex-wrap justify-center gap-1.5">
               {product.variants.map((v) => (

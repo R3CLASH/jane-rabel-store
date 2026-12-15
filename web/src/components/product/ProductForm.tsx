@@ -43,7 +43,7 @@ export default function ProductForm({ product, variants, sizeGuide }: Props) {
             {variants.map((v) => (
               <button key={v.size} type="button" disabled={v.stock <= 0} onClick={() => { setSize(v.size); setQty(1); setError(''); }} aria-pressed={size === v.size}
                 className={`min-w-[86px] border px-3 py-2.5 text-[12px] transition-colors disabled:cursor-not-allowed disabled:text-mute/50 disabled:line-through
-                  ${size === v.size ? 'border-gold bg-gold text-ink' : 'border-ivory/20 hover:border-gold'}`}>
+                  ${size === v.size ? 'border-gold bg-brand text-ink' : 'border-ivory/20 hover:border-gold'}`}>
                 {v.size}
               </button>
             ))}

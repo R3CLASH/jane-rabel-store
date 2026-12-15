@@ -9,7 +9,7 @@ export default function FreeShippingBar({ subtotal, threshold }: { subtotal: num
       <p className="mb-2 text-xs text-ivory/80">
         {left > 0 ? <>You are <span className="text-gold">{formatPrice(left)}</span> away from free delivery.</> : <span className="text-gold">You have unlocked free islandwide delivery.</span>}
       </p>
-      <div className="h-[3px] w-full bg-ivory/10"><div className="h-full bg-gold transition-all duration-500" style={{ width: `${pct}%` }} /></div>
+      <div className="h-[3px] w-full bg-ivory/10"><div className="h-full bg-brand transition-all duration-500" style={{ width: `${pct}%` }} /></div>
     </div>
   );
 }

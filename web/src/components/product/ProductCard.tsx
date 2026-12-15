@@ -22,9 +22,9 @@ export default function ProductCard({ product, priority = false, sizes }: { prod
             className="scale-105 object-cover opacity-0 transition-all duration-700 group-hover:scale-100 group-hover:opacity-100" />
         )}
         <div className="absolute left-3 top-3 flex flex-col gap-1.5">
-          {soldOut && <span className="bg-ivory px-2.5 py-1 text-[10px] font-medium uppercase tracking-[var(--tracking-wide2)] text-ink">Sold out</span>}
+          {soldOut && <span className="bg-[#f4efe6] px-2.5 py-1 text-[10px] font-medium uppercase tracking-[var(--tracking-wide2)] text-ink">Sold out</span>}
           {!soldOut && sale && (
-            <span className="bg-gold px-2.5 py-1 text-[10px] font-medium uppercase tracking-[var(--tracking-wide2)] text-ink">
+            <span className="bg-brand px-2.5 py-1 text-[10px] font-medium uppercase tracking-[var(--tracking-wide2)] text-ink">
               Save {formatPrice(Number(product.compareAtPrice) - Number(product.price))}
             </span>
           )}

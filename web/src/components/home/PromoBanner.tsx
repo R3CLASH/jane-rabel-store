@@ -5,7 +5,7 @@ import StrapiImage from '../ui/StrapiImage';
 export default function PromoBanner({ data }: { data?: Homepage['promoBanner'] }) {
   if (!data?.image && !data?.title) return null;
   return (
-    <section className="relative h-[70svh] min-h-[460px] overflow-hidden">
+    <section className="theme-dark relative h-[70svh] min-h-[460px] overflow-hidden">
       <StrapiImage media={data.image} alt={data.title || ''} fill sizes="100vw" className="object-cover" />
       <div className="absolute inset-0 bg-gradient-to-r from-ink/80 via-ink/40 to-transparent" />
       <div className="container-x relative flex h-full flex-col items-start justify-center">

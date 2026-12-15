@@ -37,7 +37,7 @@ export default function TrackForm() {
             <ol className="mb-8 grid grid-cols-5 gap-2">
               {STEPS.map((s, i) => (
                 <li key={s} className="text-center">
-                  <div className={`mb-2 h-[3px] ${i <= step ? 'bg-gold' : 'bg-ivory/15'}`} />
+                  <div className={`mb-2 h-[3px] ${i <= step ? 'bg-brand' : 'bg-ivory/15'}`} />
                   <span className={`text-[10px] uppercase tracking-[var(--tracking-wide2)] ${i <= step ? 'text-ivory' : 'text-mute'}`}>{LABEL[s]}</span>
                 </li>
               ))}

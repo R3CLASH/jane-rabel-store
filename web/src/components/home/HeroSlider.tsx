@@ -19,7 +19,7 @@ export default function HeroSlider({ slides }: { slides: Slide[] }) {
   if (!n) return null;
 
   return (
-    <section className="relative h-[78svh] min-h-[520px] w-full overflow-hidden bg-coal md:h-[88svh]" aria-roledescription="carousel" aria-label="Featured"
+    <section className="theme-dark relative h-[78svh] min-h-[520px] w-full overflow-hidden bg-coal md:h-[88svh]" aria-roledescription="carousel" aria-label="Featured"
       onMouseEnter={() => setPaused(true)} onMouseLeave={() => setPaused(false)}>
       {slides.map((s, idx) => (
         <div key={idx} className={`absolute inset-0 transition-opacity duration-1000 ${idx === i ? 'opacity-100' : 'pointer-events-none opacity-0'}`}
@@ -48,7 +48,7 @@ export default function HeroSlider({ slides }: { slides: Slide[] }) {
           <div className="absolute bottom-6 left-1/2 flex -translate-x-1/2 gap-2.5">
             {slides.map((_, idx) => (
               <button key={idx} aria-label={`Go to slide ${idx + 1}`} aria-current={idx === i} onClick={() => setI(idx)}
-                className={`h-[2px] transition-all ${idx === i ? 'w-10 bg-gold' : 'w-5 bg-ivory/40 hover:bg-ivory/70'}`} />
+                className={`h-[2px] transition-all ${idx === i ? 'w-10 bg-brand' : 'w-5 bg-ivory/40 hover:bg-ivory/70'}`} />
             ))}
           </div>
         </>

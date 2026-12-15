@@ -6,7 +6,7 @@ export default function AboutPillars({ data }: { data: Homepage }) {
   const pillars = data.aboutPillars || [];
   if (!pillars.length) return null;
   return (
-    <section className="border-t border-line bg-coal py-16 md:py-24">
+    <section className="theme-ivory border-t border-line py-16 md:py-24">
       <div className="container-x">
         <SectionHeading heading={data.aboutHeading} ctaLabel="Our story" ctaUrl="/pages/about-us" />
         <div className="grid gap-12 md:grid-cols-3 md:gap-10">

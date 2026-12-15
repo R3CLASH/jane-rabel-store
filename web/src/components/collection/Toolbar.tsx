@@ -22,7 +22,7 @@ export default function Toolbar({ total, sorts }: { total: number; sorts: { valu
 
   return (
     <>
-      <div className="sticky top-16 z-20 mb-8 flex items-center justify-between border-y border-line bg-ink/95 py-3 backdrop-blur md:top-[116px]">
+      <div className="sticky top-16 z-20 mb-8 flex items-center justify-between border-y border-line bg-surface/95 py-3 backdrop-blur md:top-[116px]">
         <button onClick={() => setOpen(true)} className="text-[11px] uppercase tracking-[var(--tracking-brand)] hover:text-gold">
           Filter{active ? ` (${active})` : ''}
         </button>

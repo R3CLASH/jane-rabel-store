@@ -69,7 +69,7 @@ async function Details({ params }: { params: Props['params'] }) {
             <span className="sr-only">{sale ? 'Sale price' : 'Price'}</span>
             <span className="text-gold">{formatPrice(p.price)}</span>
             {sale && <><span className="sr-only">Regular price</span><s className="text-base text-mute">{formatPrice(p.compareAtPrice)}</s></>}
-            {sale && <span className="bg-gold px-2 py-0.5 text-[10px] font-medium uppercase tracking-[var(--tracking-wide2)] text-ink">Sale</span>}
+            {sale && <span className="bg-brand px-2 py-0.5 text-[10px] font-medium uppercase tracking-[var(--tracking-wide2)] text-ink">Sale</span>}
           </div>
           {installments > 0 && (
             <p className="mt-2 text-sm text-mute">or {installments} instalments of <span className="text-ivory">{formatPrice(Number(p.price) / installments)}</span> with {[g?.enableMintpay && 'Mintpay', g?.enableKoko && 'Koko'].filter(Boolean).join(' or ')}</p>
@@ -103,7 +103,7 @@ async function Related({ params }: { params: Props['params'] }) {
   const related = await getRelated(p);
   if (!related.length) return null;
   return (
-    <section className="border-t border-line py-16 md:py-24">
+    <section className="theme-dark border-t border-line py-16 md:py-24">
       <div className="container-x">
         <SectionHeading heading="You may also like" />
         <ProductCarousel>{related.map((r) => <CarouselItem key={r.documentId}><ProductCard product={r} /></CarouselItem>)}</ProductCarousel>

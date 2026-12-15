@@ -32,8 +32,8 @@ async function Header({ params }: { params: Props['params'] }) {
   const banner = t.banner || t.image;
   return (
     <>
-      <section className={`relative flex items-end overflow-hidden ${banner ? 'h-[38svh] min-h-[280px]' : 'pt-16'}`}>
-        {banner && (<><StrapiImage media={banner} alt={t.name} fill priority sizes="100vw" className="object-cover" /><div className="absolute inset-0 bg-gradient-to-t from-ink via-ink/50 to-ink/20" /></>)}
+      <section className={`theme-dark relative flex items-end overflow-hidden ${banner ? 'h-[38svh] min-h-[280px]' : 'pt-16'}`}>
+        {banner && (<><StrapiImage media={banner} alt={t.name} fill priority sizes="100vw" className="object-cover" /><div className="absolute inset-0 bg-gradient-to-t from-ink/90 via-ink/50 to-ink/20" /></>)}
         <div className="container-x relative pb-10 text-center">
           <nav aria-label="Breadcrumb" className="mb-4 text-[11px] uppercase tracking-[var(--tracking-wide2)] text-mute">
             <Link href="/" className="hover:text-gold">Home</Link> <span className="mx-2">/</span> <span className="text-ivory/80">{t.name}</span>

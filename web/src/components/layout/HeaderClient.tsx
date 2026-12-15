@@ -55,7 +55,7 @@ export default function HeaderClient({ menu, siteName, logoUrl }: { menu: Menu; 
           <button aria-label={`Bag, ${count} items`} onClick={() => setCartOpen(true)} className="relative text-ivory hover:text-gold">
             <IconBag className="h-5 w-5" />
             {count > 0 && (
-              <span className="absolute -right-2 -top-2 grid h-4 min-w-4 place-items-center rounded-full bg-gold px-1 text-[10px] font-semibold text-ink">{count}</span>
+              <span className="absolute -right-2 -top-2 grid h-4 min-w-4 place-items-center rounded-full bg-brand px-1 text-[10px] font-semibold text-ink">{count}</span>
             )}
           </button>
         </div>

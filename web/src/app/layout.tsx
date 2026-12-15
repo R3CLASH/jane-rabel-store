@@ -55,9 +55,9 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
   return (
     <html lang="en" className={poppins.variable}>
       <body className="flex min-h-screen flex-col">
-        <a href="#main" className="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[60] focus:bg-gold focus:px-4 focus:py-2 focus:text-ink">Skip to content</a>
+        <a href="#main" className="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[60] focus:bg-brand focus:px-4 focus:py-2 focus:text-ink">Skip to content</a>
         <Header />
-        <main id="main" className="flex-1">{children}</main>
+        <main id="main" className="theme-light flex-1">{children}</main>
         <Footer />
         <Suspense fallback={null}><GlobalExtras /></Suspense>
       </body>

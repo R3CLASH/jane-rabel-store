@@ -53,10 +53,10 @@ export default async function Home() {
       <h1 className="sr-only">{g?.siteName || 'Jane Rabel'} – {g?.tagline || "Women's clothing in Sri Lanka"}</h1>
       <HeroSlider slides={slides} />
       <CollectionTiles data={h} />
-      <Suspense fallback={<GridSkeleton />}><ProductSection section={h.newArrivals} /></Suspense>
-      <Suspense fallback={<GridSkeleton />}><ProductSection section={h.bestSellers} /></Suspense>
+      <Suspense fallback={<GridSkeleton />}><ProductSection section={h.newArrivals} tone="ivory" /></Suspense>
+      <Suspense fallback={<GridSkeleton />}><ProductSection section={h.bestSellers} tone="dark" bordered={false} /></Suspense>
       <PromoBanner data={h.promoBanner} />
-      <Suspense fallback={<GridSkeleton />}><ProductSection section={h.featuredEdit} bordered={false} /></Suspense>
+      <Suspense fallback={<GridSkeleton />}><ProductSection section={h.featuredEdit} bordered={false} tone="light" /></Suspense>
       {h.videoBlock && (
         <VideoBlock {...h.videoBlock} video={mediaUrl(h.videoBlock.video?.url)} poster={mediaUrl(h.videoBlock.poster?.url)}
           eyebrow={h.videoBlock.eyebrow} title={h.videoBlock.title} subtitle={h.videoBlock.subtitle} />

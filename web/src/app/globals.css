@@ -1,11 +1,13 @@
 @import "tailwindcss";
 
-/* Jane Rabel brand tokens – gold on black, Poppins */
+/* Jane Rabel brand tokens – gold logo on black header/footer, light + dark content sections, Poppins */
 @theme {
   --color-ink: #070707;
   --color-coal: #0e0e0e;
   --color-panel: #151515;
   --color-panel-2: #1c1c1c;
+  --color-brand: #cca435; /* solid gold fills (buttons, badges) – same in every theme */
+  --color-surface: #070707; /* page background of the current section */
   --color-gold: #cca435;
   --color-gold-soft: #e2c46b;
   --color-gold-deep: #a8862a;
@@ -29,7 +31,40 @@ body {
   font-weight: 300;
   -webkit-font-smoothing: antialiased;
 }
-::selection { background: var(--color-gold); color: var(--color-ink); }
+::selection { background: var(--color-brand); color: var(--color-ink); }
+
+/* ---- Section themes ----
+   Header, footer and drawers stay dark. <main> is light by default;
+   sections opt back into dark with .theme-dark, and text over photos uses .on-media. */
+.theme-light {
+  --color-surface: #ffffff;
+  --color-coal: #f7f4ef;
+  --color-panel: #f4f1ec;
+  --color-panel-2: #ece8e1;
+  --color-ivory: #161412;
+  --color-mute: #6b665d;
+  --color-gold: #8a6a12; /* deeper gold so text passes contrast on white */
+  --color-gold-soft: #6f550c;
+  --color-line: rgb(22 20 18 / 0.1);
+  color-scheme: light;
+  background: var(--color-surface);
+  color: var(--color-ivory);
+}
+.theme-ivory { --color-surface: #f7f4ef; --color-coal: #ffffff; --color-panel: #ffffff; }
+.theme-dark, .on-media {
+  --color-coal: #0e0e0e;
+  --color-panel: #151515;
+  --color-panel-2: #1c1c1c;
+  --color-ivory: #f4efe6;
+  --color-mute: #a39e93;
+  --color-gold: #cca435;
+  --color-gold-soft: #e2c46b;
+  --color-line: rgb(204 164 53 / 0.18);
+  color-scheme: dark;
+  color: var(--color-ivory);
+}
+.theme-dark { --color-surface: #070707; background: var(--color-surface); }
+.theme-ivory { background: var(--color-surface); }
 
 @layer components {
   .container-x { @apply mx-auto w-full max-w-[1480px] px-5 md:px-10; }
@@ -39,8 +74,8 @@ body {
     @apply inline-flex items-center justify-center gap-2 px-7 py-3.5 text-[12px] font-medium uppercase tracking-[var(--tracking-brand)]
       transition-colors duration-300 disabled:cursor-not-allowed disabled:opacity-50;
   }
-  .btn-gold { @apply bg-gold text-ink hover:bg-gold-soft; }
-  .btn-outline { @apply border border-gold text-gold hover:bg-gold hover:text-ink; }
+  .btn-gold { @apply bg-brand text-ink hover:bg-[#e2c46b]; }
+  .btn-outline { @apply border border-gold text-gold hover:border-brand hover:bg-brand hover:text-ink; }
   .btn-ghost { @apply border border-ivory/30 text-ivory hover:border-gold hover:text-gold; }
   .link-u { @apply relative after:absolute after:-bottom-0.5 after:left-0 after:h-px after:w-0 after:bg-gold after:transition-all hover:after:w-full; }
   .field {
