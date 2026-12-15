@@ -32,7 +32,7 @@ export default function CartView() {
                       <span className="w-8 text-center text-sm">{i.quantity}</span>
                       <button aria-label="Increase quantity" className="p-2.5 hover:text-gold" onClick={() => setQty(i.key, i.quantity + 1)}><IconPlus className="h-3.5 w-3.5" /></button>
                     </div>
-                    <button onClick={() => remove(i.key)} className="text-[11px] uppercase tracking-[var(--tracking-wide2)] text-mute hover:text-gold">Remove</button>
+                    <button onClick={() => remove(i.key)} className="-my-3 py-3 pl-3 text-[11px] uppercase tracking-[var(--tracking-wide2)] text-mute hover:text-gold">Remove</button>
                   </div>
                 </div>
                 <p className="hidden text-sm md:block">{formatPrice(i.price * i.quantity)}</p>

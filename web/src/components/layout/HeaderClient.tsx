@@ -38,24 +38,24 @@ export default function HeaderClient({ menu, siteName, logoUrl }: { menu: Menu; 
   return (
     <header className={`sticky top-0 z-40 border-b transition-colors duration-300 ${scrolled ? 'border-line bg-ink/95 backdrop-blur' : 'border-transparent bg-ink'}`}>
       <div className="container-x grid h-16 grid-cols-[1fr_auto_1fr] items-center md:h-20">
-        <div className="flex items-center gap-3">
-          <button className="text-ivory lg:hidden" aria-label="Open menu" onClick={() => setMobileOpen(true)}>
+        <div className="flex items-center gap-5">
+          <button className="-m-2.5 p-2.5 text-ivory lg:hidden" aria-label="Open menu" onClick={() => setMobileOpen(true)}>
             <IconMenu className="h-6 w-6" />
           </button>
-          <button className="text-ivory hover:text-gold lg:hidden" aria-label="Search" onClick={() => setSearchOpen(true)}>
+          <button className="-m-2.5 p-2.5 text-ivory hover:text-gold lg:hidden" aria-label="Search" onClick={() => setSearchOpen(true)}>
             <IconSearch className="h-5 w-5" />
           </button>
         </div>
         <Link href="/" aria-label={`${siteName} home`} className="block">
           <Image src={logoUrl} alt={siteName} width={180} height={25} priority className="h-[22px] w-auto md:h-[26px]" />
         </Link>
-        <div className="flex items-center justify-end gap-4 md:gap-5">
-          <Link href="/account" aria-label="Account" className="hidden text-ivory hover:text-gold sm:block"><IconUser className="h-5 w-5" /></Link>
-          <button aria-label="Search" onClick={() => setSearchOpen(true)} className="hidden text-ivory hover:text-gold lg:block"><IconSearch className="h-5 w-5" /></button>
-          <button aria-label={`Bag, ${count} items`} onClick={() => setCartOpen(true)} className="relative text-ivory hover:text-gold">
+        <div className="flex items-center justify-end gap-5 md:gap-6">
+          <Link href="/account" aria-label="Account" className="-m-2.5 hidden p-2.5 text-ivory hover:text-gold sm:block"><IconUser className="h-5 w-5" /></Link>
+          <button aria-label="Search" onClick={() => setSearchOpen(true)} className="-m-2.5 hidden p-2.5 text-ivory hover:text-gold lg:block"><IconSearch className="h-5 w-5" /></button>
+          <button aria-label={`Bag, ${count} items`} onClick={() => setCartOpen(true)} className="relative -m-2.5 p-2.5 text-ivory hover:text-gold">
             <IconBag className="h-5 w-5" />
             {count > 0 && (
-              <span className="absolute -right-2 -top-2 grid h-4 min-w-4 place-items-center rounded-full bg-brand px-1 text-[10px] font-semibold text-ink">{count}</span>
+              <span className="absolute right-0.5 top-0.5 grid h-4 min-w-4 place-items-center rounded-full bg-brand px-1 text-[10px] font-semibold text-ink">{count}</span>
             )}
           </button>
         </div>

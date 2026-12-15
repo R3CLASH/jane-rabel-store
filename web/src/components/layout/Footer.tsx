@@ -17,7 +17,7 @@ export default async function Footer() {
           <ul className="mt-6 flex gap-4">
             {g?.socialLinks?.map((s) => (
               <li key={s.platform}>
-                <a href={s.url} target="_blank" rel="noopener noreferrer" aria-label={s.platform} className="grid h-9 w-9 place-items-center border border-line text-ivory/80 transition-colors hover:border-gold hover:text-gold">
+                <a href={s.url} target="_blank" rel="noopener noreferrer" aria-label={s.platform} className="grid h-10 w-10 place-items-center border border-line text-ivory/80 transition-colors hover:border-gold hover:text-gold">
                   <SocialIcon platform={s.platform} className="h-4 w-4" />
                 </a>
               </li>
@@ -27,7 +27,7 @@ export default async function Footer() {
         <div>
           <h3 className="h-display mb-5 text-[13px]">Information</h3>
           <ul className="space-y-3 text-sm text-mute">
-            {nav.footerLinks.map((l) => <li key={l.url}><Link href={l.url} className="hover:text-gold">{l.label}</Link></li>)}
+            {nav.footerLinks.map((l) => <li key={l.url}><Link href={l.url} className="inline-block py-1 hover:text-gold">{l.label}</Link></li>)}
           </ul>
         </div>
         <Newsletter title={g?.newsletterTitle} text={g?.newsletterText} />

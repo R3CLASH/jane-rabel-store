@@ -1,4 +1,5 @@
 import type { Core } from '@strapi/strapi';
+import { tidyAdminLayouts } from './admin-layout';
 import { seedDemo } from './seed';
 
 const PUBLIC_READ: Record<string, string[]> = {
@@ -46,6 +47,7 @@ export default {
 
   async bootstrap({ strapi }: { strapi: Core.Strapi }) {
     await grantReadAccess(strapi);
+    try { await tidyAdminLayouts(strapi); } catch (e) { strapi.log.warn(`[admin-layout] skipped: ${(e as Error).message}`); }
     if (process.env.SEED_DEMO !== 'false') {
       try { await seedDemo(strapi); } catch (e) { strapi.log.error('[seed] failed', e); }
     }

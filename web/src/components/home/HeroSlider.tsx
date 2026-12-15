@@ -45,10 +45,11 @@ export default function HeroSlider({ slides }: { slides: Slide[] }) {
         <>
           <button aria-label="Previous slide" onClick={() => go(-1)} className="absolute left-4 top-1/2 hidden -translate-y-1/2 p-2 text-ivory/70 hover:text-gold md:block"><IconChevron className="h-7 w-7 rotate-180" /></button>
           <button aria-label="Next slide" onClick={() => go(1)} className="absolute right-4 top-1/2 hidden -translate-y-1/2 p-2 text-ivory/70 hover:text-gold md:block"><IconChevron className="h-7 w-7" /></button>
-          <div className="absolute bottom-6 left-1/2 flex -translate-x-1/2 gap-2.5">
+          <div className="absolute bottom-2 left-1/2 flex -translate-x-1/2">
             {slides.map((_, idx) => (
-              <button key={idx} aria-label={`Go to slide ${idx + 1}`} aria-current={idx === i} onClick={() => setI(idx)}
-                className={`h-[2px] transition-all ${idx === i ? 'w-10 bg-brand' : 'w-5 bg-ivory/40 hover:bg-ivory/70'}`} />
+              <button key={idx} aria-label={`Go to slide ${idx + 1}`} aria-current={idx === i} onClick={() => setI(idx)} className="group grid h-11 place-items-center px-1.5">
+                <span className={`block h-[2px] transition-all ${idx === i ? 'w-10 bg-brand' : 'w-5 bg-ivory/40 group-hover:bg-ivory/70'}`} />
+              </button>
             ))}
           </div>
         </>

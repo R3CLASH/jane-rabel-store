@@ -44,6 +44,15 @@ export default ({ strapi }: { strapi: Core.Strapi }) => ({
     if (!Array.isArray(lines) || lines.length === 0) throw new CheckoutError('Your bag is empty.');
     if (lines.length > 50) throw new CheckoutError('Too many items in the bag.');
 
+    // Merge repeated product + size lines so stock and quantity limits apply to the total, not to each line.
+    const merged = new Map<string, CartLine>();
+    for (const l of lines) {
+      const key = `${String(l?.documentId)}|${l?.size ?? ''}`;
+      const prev = merged.get(key);
+      merged.set(key, prev ? { ...prev, quantity: Number(prev.quantity) + Number(l.quantity) } : l);
+    }
+    lines = [...merged.values()];
+
     const ids = [...new Set(lines.map((l) => String(l.documentId)))];
     const products: any[] = await strapi.documents(PRODUCT).findMany({
       filters: { documentId: { $in: ids } },

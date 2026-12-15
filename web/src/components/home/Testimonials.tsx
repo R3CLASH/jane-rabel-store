@@ -24,9 +24,9 @@ export default function Testimonials({ eyebrow, heading, items }: { eyebrow?: st
           <p className="mt-6 text-[12px] uppercase tracking-[var(--tracking-brand)] text-gold">— {t.name}</p>
         </div>
         {items.length > 1 && (
-          <div className="mt-8 flex gap-2.5">
+          <div className="mt-5 flex">
             {items.map((_, k) => (
-              <button key={k} aria-label={`Go to review ${k + 1}`} onClick={() => setI(k)} className={`h-[2px] transition-all ${k === i ? 'w-10 bg-brand' : 'w-5 bg-ivory/30'}`} />
+              <button key={k} aria-label={`Go to review ${k + 1}`} onClick={() => setI(k)} className="grid h-11 place-items-center px-1.5"><span className={`block h-[2px] transition-all ${k === i ? 'w-10 bg-brand' : 'w-5 bg-ivory/30'}`} /></button>
             ))}
           </div>
         )}
