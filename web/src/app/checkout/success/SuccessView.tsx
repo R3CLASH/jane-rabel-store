@@ -3,6 +3,7 @@ import Link from 'next/link';
 import { useSearchParams } from 'next/navigation';
 import { useEffect, useState } from 'react';
 import { formatPrice } from '@/lib/format';
+import { track } from '@/lib/track';
 
 export default function SuccessView() {
   const sp = useSearchParams();
@@ -10,6 +11,12 @@ export default function SuccessView() {
   const [last, setLast] = useState<any>(null);
   useEffect(() => {
     try { const d = JSON.parse(sessionStorage.getItem('jr-last-order') || 'null'); if (d?.orderNumber === orderNumber) setLast(d); } catch {}
+  }, [orderNumber]);
+  useEffect(() => {
+    if (!orderNumber) return;
+    const key = `jr-tracked-${orderNumber}`;
+    try { if (sessionStorage.getItem(key)) return; sessionStorage.setItem(key, '1'); } catch {}
+    track('purchase', { orderNumber });
   }, [orderNumber]);
   return (
     <div className="container-x flex min-h-[60vh] flex-col items-center justify-center py-20 text-center">

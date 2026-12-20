@@ -6,6 +6,8 @@ import Header from '@/components/layout/Header';
 import Footer from '@/components/layout/Footer';
 import CartDrawer from '@/components/cart/CartDrawer';
 import WhatsAppButton from '@/components/layout/WhatsAppButton';
+import ScrollToTop from '@/components/layout/ScrollToTop';
+import { PageViewTracker } from '@/components/analytics/Trackers';
 import { getGlobal } from '@/lib/data';
 import { mediaUrl } from '@/lib/strapi';
 
@@ -47,6 +49,7 @@ async function GlobalExtras() {
     <>
       <CartDrawer freeShippingThreshold={Number(g?.freeShippingThreshold ?? 12000)} />
       <WhatsAppButton number={g?.whatsappNumber} />
+      <ScrollToTop aboveWhatsApp={!!(g?.whatsappNumber || '').replace(/\D/g, '') && !/X/i.test(g?.whatsappNumber || '')} />
     </>
   );
 }
@@ -60,6 +63,7 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
         <main id="main" className="theme-light flex-1">{children}</main>
         <Footer />
         <Suspense fallback={null}><GlobalExtras /></Suspense>
+        <Suspense fallback={null}><PageViewTracker /></Suspense>
       </body>
     </html>
   );

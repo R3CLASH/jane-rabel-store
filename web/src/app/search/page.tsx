@@ -2,6 +2,7 @@ import type { Metadata } from 'next';
 import { Suspense } from 'react';
 import { getProducts } from '@/lib/data';
 import ProductGrid from '@/components/product/ProductGrid';
+import { SearchTracker } from '@/components/analytics/Trackers';
 
 export const metadata: Metadata = { title: 'Search', robots: { index: false } };
 
@@ -18,6 +19,7 @@ async function Results({ searchParams }: { searchParams: PageProps<'/search'>['s
       </form>
       {q && <p className="mb-8 text-center text-sm text-mute">{pagination.total} {pagination.total === 1 ? 'result' : 'results'} for “{q}”</p>}
       {q ? <ProductGrid products={products} /> : null}
+      {q ? <SearchTracker query={q} results={pagination.total} /> : null}
     </>
   );
 }

@@ -5,6 +5,7 @@ import { useRouter, useSearchParams } from 'next/navigation';
 import { useCallback, useEffect, useRef, useState } from 'react';
 import { useCart } from '@/lib/cart';
 import { formatPrice } from '@/lib/format';
+import { track } from '@/lib/track';
 
 type Quote = {
   items: { productDocumentId: string; name: string; size: string | null; quantity: number; unitPrice: number; lineTotal: number; image: string | null }[];
@@ -40,6 +41,12 @@ export default function CheckoutForm() {
   const payForm = useRef<HTMLFormElement>(null);
 
   useEffect(() => setMounted(true), []);
+  const startedRef = useRef(false);
+  useEffect(() => {
+    if (!mounted || !items.length || startedRef.current) return;
+    startedRef.current = true;
+    track('checkout_start', { value: items.reduce((n, i) => n + i.price * i.quantity, 0), quantity: items.reduce((n, i) => n + i.quantity, 0) });
+  }, [mounted, items]);
   const lines = items.map((i) => ({ documentId: i.documentId, size: i.size, quantity: i.quantity }));
   const linesKey = JSON.stringify(lines);
 

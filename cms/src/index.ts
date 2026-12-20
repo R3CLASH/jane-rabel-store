@@ -1,5 +1,6 @@
 import type { Core } from '@strapi/strapi';
 import { tidyAdminLayouts } from './admin-layout';
+import { bootAnalytics, registerAnalyticsRoutes } from './analytics';
 import { seedDemo } from './seed';
 
 const PUBLIC_READ: Record<string, string[]> = {
@@ -28,6 +29,7 @@ async function grantReadAccess(strapi: Core.Strapi) {
 
 export default {
   register({ strapi }: { strapi: Core.Strapi }) {
+    registerAnalyticsRoutes(strapi);
     // When an admin cancels or refunds an order, put the stock back (once).
     strapi.documents.use(async (context, next) => {
       const result: any = await next();
@@ -47,6 +49,7 @@ export default {
 
   async bootstrap({ strapi }: { strapi: Core.Strapi }) {
     await grantReadAccess(strapi);
+    try { await bootAnalytics(strapi); } catch (e) { strapi.log.error('[analytics] setup failed', e); }
     try { await tidyAdminLayouts(strapi); } catch (e) { strapi.log.warn(`[admin-layout] skipped: ${(e as Error).message}`); }
     if (process.env.SEED_DEMO !== 'false') {
       try { await seedDemo(strapi); } catch (e) { strapi.log.error('[seed] failed', e); }

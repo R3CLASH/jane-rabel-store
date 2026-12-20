@@ -152,6 +152,27 @@ Without this webhook, the site still refreshes itself within about a minute.
 
 ---
 
+## Store analytics
+
+The dashboard has an **Analytics** item in the left menu (pie-chart icon). Pick a period – today, last 7/30/90 days, this or last month, this year, last 12 months or custom dates – and every figure is compared with the period before.
+
+| Tab | What it shows |
+| --- | --- |
+| Overview | Sales, orders, average order value, conversion rate, visitors, items sold, add-to-bag rate, checkout drop-off, a daily/monthly trend chart, the shopper journey (visit → product → bag → checkout → order), orders to fulfil, unfinished card payments, low stock |
+| Products | Most viewed, best sellers, most added to bag, view-to-purchase rate, sales by category, products viewed a lot but not bought, products nobody viewed |
+| Orders | Discounts, delivery fees, cancellations, items per order, order status, payment methods, delivery districts, busiest hours and days, discount codes, latest orders |
+| Customers | Customers who ordered, first-time vs returning, new accounts, repeat rate, top customers |
+| Traffic | Visits, page views, pages per visit, bag drop-off, where visitors come from (with orders and sales per source), devices, top pages, campaigns, searches and searches with no results |
+| Inventory | Units and value in stock, sizes running low, sizes sold out (with how many sold in the period) |
+
+Exports: orders, daily figures and product stats as CSV (opens in Excel or Google Sheets). The page refreshes itself every 2 minutes and shows how many people are on the site right now.
+
+**How it works.** Sales figures come straight from the orders. Visits come from light, cookie-free tracking on the storefront (`web/src/lib/track.ts` → `/api/collect` → CMS `/api/analytics/collect`). It stores a random visitor id, page, product, device, referring site and `utm_*` campaign tags – never names, emails or IP addresses. Bots and link previews are ignored, and shoppers with “Do Not Track” or Global Privacy Control on are not counted. Events are kept for 400 days (`ANALYTICS_RETENTION_DAYS`) in the `jr_analytics_events` table. Times use `STORE_TIMEZONE` (default `Asia/Colombo`).
+
+A “sale” is an order that isn’t cancelled or refunded; card orders count once PayHere confirms payment. Tag links in posts and ads like `https://janerabel.lk/collections/new-arrivals?utm_source=instagram&utm_campaign=new-drop` to see campaigns in the Traffic tab.
+
+Privacy policy wording to add: *“We use privacy-friendly analytics to understand how our store is used. It doesn’t use cookies or collect personal details, and it respects your browser’s Do Not Track setting.”*
+
 ## Project structure
 
 ```
