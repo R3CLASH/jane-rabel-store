@@ -2,6 +2,7 @@ import type { Core } from '@strapi/strapi';
 import { tidyAdminLayouts } from './admin-layout';
 import { bootAnalytics, registerAnalyticsRoutes } from './analytics';
 import { seedDemo } from './seed';
+import { importClientProducts } from './seed/client-import';
 
 const PUBLIC_READ: Record<string, string[]> = {
   'api::product.product': ['find', 'findOne'],
@@ -54,5 +55,6 @@ export default {
     if (process.env.SEED_DEMO !== 'false') {
       try { await seedDemo(strapi); } catch (e) { strapi.log.error('[seed] failed', e); }
     }
+    try { await importClientProducts(strapi); } catch (e) { strapi.log.error('[client-import] failed', e); }
   },
 };
